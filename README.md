@@ -57,7 +57,12 @@ Criação Integrada (EPG + Domain)		                            docs/MANUAL_CREA
 Static Ports (Access / Port-Channel)		                        docs/MANUAL_STATIC_PORTS.md
 Static Ports vPC				                                        docs/MANUAL_STATIC_PORTS_VPC.md
 L3Out						                                                docs/MANUAL_L3OUT.md
+Policy Groups (Port Trunk/Access)                       		    docs/MANUAL_POLICY_GROUP.md
+Policy Groups (VPC)               		                          docs/MANUAL_VPC_POLICY_GROUP.md
+Profile (Port Trunk / Access)               		                docs/MANUAL_TRUNK.md
+Profile (VPC)               		                                docs/MANUAL_VPC.md
 Descomissionamento (Delete EPG / BD)		                        docs/MANUAL_DELETE_EPG_BD.md
+
 
 ⚙️ Pré-requisitos e InstalaçãoPython 3.8+
 Acesso HTTPS (porta 443) ao Cisco APIC com usuário habilitado para chamadas REST API.
