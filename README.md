@@ -10,12 +10,18 @@ O projeto organiza os fluxos operacionais por domínio funcional (Fabric Access 
 
 ```text
 automator-infra-aci/
-├── tenant/       # Provisionamento de Tenants e VRFs
-├── bd/           # Criação e configuração de Bridge Domains e Subnets
-├── epg/          # Gestão de Application Profiles, EPGs, Static Ports (Access/vPC) e limpeza
-├── l3out/        # Automação de L3Outs e conectividade externa
-├── physical/     # Fabric Access Policies: VLAN Pools, AAEPs, Physical Domains e L3OUT Domains
-└── docs/         # Manuais operacionais detalhados por módulo
+├── tenant/               # Provisionamento de Tenants e VRFs
+├── bd/                   # Criação e configuração de Bridge Domains e Subnets
+├── epg/                  # Gestão de Application Profiles, EPGs, Static Ports (Access/vPC) e limpeza
+├── l3out/                # Automação de L3Outs e conectividade externa
+├── physical/             # Fabric Access Policies
+│   ├── vlanpool/         # Criação de VLAN Pools
+│   ├── aaep/             # Provisionamento de AAEPs
+│   ├── dom/              # Criação e associação de Physical Domains
+│   ├── L3-dom/           # Criação de L3 Domains e associação a AAEPs
+│   ├── Policy groups/    # Criação e remoção de Leaf Access Port e vPC Policy Groups
+│   └── profile/          # Criação e remoção de Interface Profiles / Port Selectors (Trunk e vPC)
+└── docs/                 # Manuais operacionais detalhados por módulo
 
 🚀 Módulos e FuncionalidadesFabric Access Policies (physical/):
 Criação de VLAN Pools (alocação estática/dinâmica e faixas de VLAN).
